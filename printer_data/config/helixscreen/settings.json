@@ -21,7 +21,7 @@
     "drm_device": "",
     "gcode_3d_rate": {
       "board": "unknown/4c/100bm/800x480/32bpp",
-      "rate": 2710.059814453125,
+      "rate": 19113.958984375,
       "version": "1.1.0 (e82a1bb)"
     },
     "gcode_render_mode": 0,
@@ -103,28 +103,6 @@
         "temp_bucket": 1,
         "timestamp": 1793744178,
         "total": 410,
-        "window": 1
-      },
-      {
-        "phases": {
-          "BED_MESH": 245,
-          "HOMING": 36,
-          "Z_TILT": 191
-        },
-        "temp_bucket": 2,
-        "timestamp": 1793420777,
-        "total": 514,
-        "window": 1
-      },
-      {
-        "phases": {
-          "BED_MESH": 182,
-          "HOMING": 42,
-          "Z_TILT": 190
-        },
-        "temp_bucket": 2,
-        "timestamp": 1793747061,
-        "total": 466,
         "window": 1
       },
       {
@@ -219,6 +197,32 @@
         "timestamp": 1795602754,
         "total": 542,
         "window": 1
+      },
+      {
+        "heating": 62,
+        "phases": {
+          "BED_MESH": 77,
+          "HOMING": 45,
+          "PURGING": 1,
+          "Z_TILT": 191
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796342047,
+        "total": 410,
+        "window": 1
+      },
+      {
+        "heating": 110,
+        "phases": {
+          "BED_MESH": 47,
+          "HOMING": 31,
+          "PURGING": 136,
+          "Z_TILT": 192
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796352919,
+        "total": 524,
+        "window": 1
       }
     ]
   },
@@ -228,8 +232,8 @@
         "toolhead_style": 3
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"注水漏斗20261028_ABS_6h27m.gcode\",\"job_id\":\"00002B\",\"object_height\":149.65,\"start_time\":1795602211.9162457}",
-        "outlines": "{\"filename\":\"注水漏斗20261028_ABS_6h27m.gcode\",\"objects\":[[[136.7,119.6],[240.3,119.6],[240.3,222.3],[136.7,222.3]]]}"
+        "last_occupied": "{\"filename\":\"skirt final_ABS_10m27s.gcode\",\"job_id\":\"00002E\",\"object_height\":8.45,\"start_time\":1796352395.305317}",
+        "outlines": "{\"filename\":\"skirt final_ABS_10m27s.gcode\",\"objects\":[[[179.9,187.1],[213.9,187.1],[213.9,221.1],[179.9,221.1]],[[166.1,153.9],[200.1,153.9],[200.1,187.9],[166.1,187.9]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -345,7 +349,7 @@
             "temperature_sensor NH36",
             "temperature_fan controller_fan"
           ],
-          "timestamp": "2026-11-25T10:23:07Z"
+          "timestamp": "2026-11-25T17:59:30Z"
         },
         "optional": []
       },
@@ -413,20 +417,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 13.308333333318346
+            "used_h": 15.902499999977124
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 13.308333333318346
+            "used_h": 15.902499999977124
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 13.308333333318346
+            "used_h": 15.902499999977124
           }
         },
-        "total_h": 13.308333333318346
+        "total_h": 15.902499999977124
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -595,10 +599,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.38419046998023987
+        "heat_rate": 0.3194305896759033
       },
       "heater_bed": {
-        "heat_rate": 2.330017328262329
+        "heat_rate": 2.2438430786132813
       }
     }
   },
