@@ -21,7 +21,7 @@
     "drm_device": "",
     "gcode_3d_rate": {
       "board": "unknown/4c/100bm/800x480/32bpp",
-      "rate": 19113.958984375,
+      "rate": 16052.69921875,
       "version": "1.1.0 (e82a1bb)"
     },
     "gcode_render_mode": 0,
@@ -68,7 +68,7 @@
   "language": "en",
   "log_path": "/tmp/helixscreen.log",
   "motion": {
-    "jog_mode": 0
+    "jog_mode": 1
   },
   "print_start_history": {
     "entries": [
@@ -103,28 +103,6 @@
         "temp_bucket": 1,
         "timestamp": 1793744178,
         "total": 410,
-        "window": 1
-      },
-      {
-        "phases": {
-          "BED_MESH": 178,
-          "HOMING": 40,
-          "Z_TILT": 132
-        },
-        "temp_bucket": 2,
-        "timestamp": 1793749619,
-        "total": 397,
-        "window": 1
-      },
-      {
-        "phases": {
-          "BED_MESH": 305,
-          "HOMING": 40,
-          "Z_TILT": 132
-        },
-        "temp_bucket": 2,
-        "timestamp": 1793752508,
-        "total": 527,
         "window": 1
       },
       {
@@ -223,6 +201,32 @@
         "timestamp": 1796352919,
         "total": 524,
         "window": 1
+      },
+      {
+        "heating": 70,
+        "phases": {
+          "BED_MESH": 116,
+          "HOMING": 23,
+          "PURGING": 1,
+          "Z_TILT": 132
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796695460,
+        "total": 336,
+        "window": 1
+      },
+      {
+        "heating": 147,
+        "phases": {
+          "BED_MESH": 117,
+          "HOMING": 29,
+          "PURGING": 1047,
+          "Z_TILT": 132
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796698699,
+        "total": 1513,
+        "window": 1
       }
     ]
   },
@@ -232,8 +236,8 @@
         "toolhead_style": 3
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"skirt final_ABS_10m27s.gcode\",\"job_id\":\"00002E\",\"object_height\":8.45,\"start_time\":1796352395.305317}",
-        "outlines": "{\"filename\":\"skirt final_ABS_10m27s.gcode\",\"objects\":[[[179.9,187.1],[213.9,187.1],[213.9,221.1],[179.9,221.1]],[[166.1,153.9],[200.1,153.9],[200.1,187.9],[166.1,187.9]]]}"
+        "last_occupied": "{\"filename\":\"Body4_PLA_9h11m.gcode\",\"job_id\":\"000032\",\"object_height\":22.85,\"start_time\":1796697185.72243}",
+        "outlines": "{\"filename\":\"Body4_PLA_9h11m.gcode\",\"objects\":[[[104.7,79.8],[277.2,79.8],[277.2,246.3],[104.7,246.3]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -349,7 +353,7 @@
             "temperature_sensor NH36",
             "temperature_fan controller_fan"
           ],
-          "timestamp": "2026-11-25T17:59:30Z"
+          "timestamp": "2026-12-08T01:22:37Z"
         },
         "optional": []
       },
@@ -417,20 +421,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 15.902499999977124
+            "used_h": 25.22527777778551
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 15.902499999977124
+            "used_h": 25.22527777778551
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 15.902499999977124
+            "used_h": 25.22527777778551
           }
         },
-        "total_h": 15.902499999977124
+        "total_h": 25.22527777778551
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -599,10 +603,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.3194305896759033
+        "heat_rate": 0.3053218424320221
       },
       "heater_bed": {
-        "heat_rate": 2.2438430786132813
+        "heat_rate": 2.5806751251220703
       }
     }
   },
